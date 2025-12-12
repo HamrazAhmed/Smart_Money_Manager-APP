@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="54"
+        android:translateY="54">
+        <!-- Main Document / Invoicing Card -->
+        <path
+            android:fillColor="#EAF2FA"
+            android:pathData="M -22,-27 C -25,-27 -27,-25 -27,-22 L -27,22 C -27,25 -25,27 -22,27 L 22,27 C 25,27 27,25 27,22 L 27,-22 C 27,-25 25,-27 22,-27 Z" />
+        <!-- Top Accent Header Band -->
+        <path
+            android:fillColor="#0F4C81"
+            android:pathData="M -22,-27 C -25,-27 -27,-25 -27,-22 L -27,-10 L 27,-10 L 27,-22 C 27,-25 25,-27 22,-27 Z" />
+        <!-- Document Notch/Accent Lines -->
+        <path
+            android:fillColor="#7FD0DE"
+            android:pathData="M -20,-19 L -12,-19 L -12,-17 L -20,-17 Z M -8,-19 L 10,-19 L 10,-17 L -8,-17 Z" />
+        <!-- Money / Shield Central Badge -->
+        <path
+            android:fillColor="#0F4C81"
+            android:pathData="M 0,-4 C 9,-4 16,1 16,10 C 16,19 7,24 0,25 C -7,24 -16,19 -16,10 C -16,1 -9,-4 0,-4 Z" />
+        <!-- Teal Inner Shield -->
+        <path
+            android:fillColor="#2A7F8E"
+            android:pathData="M 0,-2 C 7,-2 13,2 13,10 C 13,17 5,21 0,22 C -5,21 -13,17 -13,10 C -13,2 -7,-2 0,-2 Z" />
+        <!-- White Currency & Checkmark Symbol in Center -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M -2,4 L 2,4 L 2,6 L 6,6 L 6,9 L 2,9 L 2,11 L 6,11 L 6,13 L 2,13 L 2,16 L -2,16 L -2,13 L -6,13 L -6,11 L -2,11 L -2,9 L -6,9 L -6,6 L -2,6 Z" />
+        <!-- Floating upward trend indicator in upper right -->
+        <path
+            android:fillColor="#6FD79C"
+            android:pathData="M 12,-18 L 19,-25 L 23,-21 L 23,-27 L 17,-27 L 20,-24 L 14,-18 Z" />
+    </group>
+</vector>
